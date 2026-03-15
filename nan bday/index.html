@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Nandani ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body{
+margin:0;
+font-family:"Poppins",sans-serif;
+background:linear-gradient(to bottom,#ffe6f0,#fff);
+color:#444;
+overflow-x:hidden;
+}
+
+/* soft animated glow */
+body::before{
+content:"";
+position:fixed;
+top:-50%;
+left:-50%;
+width:200%;
+height:200%;
+background:radial-gradient(circle,#ffb6d5 0%,transparent 60%);
+animation:bgMove 14s linear infinite;
+opacity:.35;
+z-index:-1;
+}
+
+@keyframes bgMove{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+section{
+padding:60px 18px;
+text-align:center;
+}
+
+h1,h2{
+font-family:"Great Vibes",cursive;
+color:#ff4d88;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.hero h1{
+font-size:3em;
+}
+
+/* cards */
+.card{
+max-width:720px;
+margin:auto;
+background:white;
+padding:28px;
+border-radius:18px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* gallery */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:12px;
+max-width:900px;
+margin:auto;
+}
+
+.gallery img{
+width:100%;
+height:170px;
+object-fit:cover;
+border-radius:12px;
+transition:.3s;
+}
+
+.gallery img:active{
+transform:scale(1.25);
+z-index:10;
+}
+
+/* note */
+.note-img{
+width:100%;
+max-width:520px;
+border-radius:15px;
+}
+
+/* music button */
+.music-btn{
+position:fixed;
+bottom:18px;
+right:18px;
+width:50px;
+height:50px;
+background:#ff4d88;
+color:white;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:22px;
+cursor:pointer;
+z-index:1000;
+box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* balloons */
+.balloon{
+position:absolute;
+width:40px;
+height:50px;
+background:red;
+border-radius:50% 50% 45% 45%;
+animation:floatUp linear forwards;
+}
+
+/* balloon knot */
+.balloon::before{
+content:"";
+position:absolute;
+bottom:-6px;
+left:50%;
+transform:translateX(-50%);
+width:8px;
+height:8px;
+background:inherit;
+clip-path:polygon(50% 100%,0 0,100% 0);
+}
+
+/* balloon string */
+.balloon::after{
+content:"";
+position:absolute;
+top:50px;
+left:50%;
+transform:translateX(-50%);
+width:2px;
+height:45px;
+background:#999;
+}
+
+@keyframes floatUp{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-20vh);}
+}
+
+/* hearts */
+.heart{
+position:fixed;
+font-size:20px;
+animation:heartFloat 2s forwards;
+}
+
+@keyframes heartFloat{
+0%{transform:translateY(0);}
+100%{transform:translateY(-120px);opacity:0;}
+}
+
+/* confetti */
+.confetti{
+position:fixed;
+width:8px;
+height:12px;
+top:-20px;
+animation:confettiFall linear forwards;
+}
+
+@keyframes confettiFall{
+0%{transform:translateY(-20px);}
+100%{transform:translateY(110vh) rotate(720deg);}
+}
+
+/* intro */
+#intro{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+z-index:9999;
+color:white;
+overflow:hidden;
+}
+
+#countdown{
+font-size:4rem;
+}
+
+#introText{
+font-size:2.5rem;
+color:#ff4d88;
+}
+
+.firework{
+position:fixed;
+width:6px;
+height:6px;
+border-radius:50%;
+animation:explode 1s forwards;
+}
+
+@keyframes explode{
+0%{transform:scale(1);}
+100%{transform:scale(25);opacity:0;}
+}
+
+/* Unlock Button Styling */
+button {
+    background: #ff4d88;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+button:hover {
+    transform: scale(1.05);
+}
+input {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+    width: 70%;
+    margin-bottom: 10px;
+}
+   /* Interactive Cake */
+        .cake-container { margin: 40px 0; cursor: pointer; }
+        .cake { position: relative; width: 200px; height: 150px; margin: auto; }
+        .layer { background: #5b3a06; border-radius: 10px; position: absolute; width: 100%; height: 40px; }
+        .bottom { bottom: 0; }
+        .middle { bottom: 35px; scale: 0.9; }
+        .top { bottom: 70px; scale: 0.8; }
+        .icing { position: absolute; bottom: 100px; left: 10%; width: 80%; height: 20px; background: #f3ead7; border-radius: 20px; }
+        
+        .candle {
+            width: 10px; height: 35px; background: #b40000;
+            position: absolute; bottom: 120px; left: 50%; transform: translateX(-50%);
+            border-radius: 5px;
+        }
+
+        .flame {
+            width: 15px; height: 22px; background: orange; border-radius: 50%;
+            position: absolute; top: -20px; left: 50%; transform: translateX(-50%);
+            box-shadow: 0 0 15px orange;
+            animation: flicker 0.6s infinite alternate;
+        }
+
+        @keyframes flicker { to { transform: translateX(-50%) scale(1.2); } }
+        .cake-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+    cursor: pointer;
+}
+
+.cake-body {
+    position: relative;
+    width: 200px;
+    height: 160px;
+}
+
+/* The Plate */
+.plate {
+    position: absolute;
+    bottom: -10px;
+    width: 220px;
+    height: 20px;
+    background: #e0e0e0;
+    border-radius: 50%;
+    left: -10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Cake Layers */
+.layer {
+    position: absolute;
+    width: 200px;
+    height: 50px;
+    background: #5b3a06; /* Chocolate color */
+    border-radius: 12px;
+}
+.layer-bottom { bottom: 0; }
+.layer-middle { bottom: 35px; transform: scale(0.9); }
+.layer-top    { bottom: 70px; transform: scale(0.8); }
+
+/* Icing & Drips */
+.icing-top {
+    position: absolute;
+    bottom: 105px;
+    left: 20px;
+    width: 160px;
+    height: 20px;
+    background: #f3ead7; /* Vanilla icing */
+    border-radius: 20px;
+    z-index: 2;
+}
+
+.dripping {
+    position: absolute;
+    background: #f3ead7;
+    width: 25px;
+    height: 30px;
+    border-radius: 0 0 15px 15px;
+    z-index: 1;
+}
+.dripping-1 { left: 40px; bottom: 85px; }
+.dripping-2 { right: 40px; bottom: 80px; height: 40px; }
+
+/* The Candle */
+.candle-stick {
+    position: absolute;
+    bottom: 120px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 10px;
+    height: 35px;
+    background: #b40000;
+    border-radius: 4px;
+    z-index: 3;
+}
+
+.flame-animation {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 20px;
+    background: orange;
+    border-radius: 50%;
+    box-shadow: 0 0 15px orange;
+    animation: flicker 0.6s infinite alternate;
+    will-change: transform;
+}
+
+@keyframes flicker {
+    from { transform: translateX(-50%) scale(1); }
+    to { transform: translateX(-50%) scale(1.25); }
+}
+/* Gift Section */
+.gift-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.gift-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2x2 grid for mobile screens */
+    gap: 20px;
+    max-width: 350px;
+    margin: 20px auto;
+}
+
+.gift-item {
+    background: #ffffff;
+    border: 2px solid #ff4d88;
+    border-radius: 15px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.gift-box-icon {
+    font-size: 40px;
+    animation: wobble 2s infinite;
+    will-change: transform;
+}
+
+/* Wobble animation to catch her eye */
+@keyframes wobble {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(8deg); }
+    75% { transform: rotate(-8deg); }
+}
+
+.gift-item.opened {
+    background: #ffe6f0;
+    border-style: dashed;
+    animation: none;
+}
+
+.gift-item.opened .gift-box-icon {
+    display: none;
+}
+
+.gift-text {
+    font-size: 14px;
+    color: #ff4d88;
+    font-weight: 500;
+    padding: 10px;
+    animation: fadeIn 0.5s forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+/* Special Gift Section */
+.special-gift-section {
+    padding: 60px 20px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 30px;
+    margin: 20px;
+}
+
+.special-gift-card {
+    background: white;
+    border: 3px solid #ffd700; /* Gold Border */
+    padding: 40px 20px;
+    border-radius: 25px;
+    display: inline-block;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    transition: transform 0.3s ease;
+    max-width: 300px;
+    will-change: transform;
+}
+
+.special-gift-card:active {
+    transform: scale(0.95);
+}
+
+.gift-box-large {
+    font-size: 80px;
+    margin-bottom: 15px;
+    display: inline-block;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+    40% {transform: translateY(-20px);}
+    60% {transform: translateY(-10px);}
+}
+
+.special-gift-card p {
+    color: #444;
+    font-weight: 600;
+    margin: 0;
+}
+/* rocket */
+.rocket{
+position:absolute;
+bottom:0;
+width:3px;
+height:20px;
+background:white;
+}
+
+/* spark particles */
+.spark{
+position:absolute;
+width:4px;
+height:4px;
+border-radius:50%;
+}
+.rocket{
+position:absolute;
+bottom:0;
+width:3px;
+height:18px;
+background:white;
+box-shadow:0 0 6px white;
+}
+
+.trail{
+position:absolute;
+width:2px;
+height:6px;
+background:orange;
+opacity:.8;
+}
+
+.spark{
+position:absolute;
+width:5px;
+height:5px;
+border-radius:50%;
+}
+/* professional gallery */
+
+.gallery img{
+cursor:pointer;
+transition:.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* viewer */
+
+#galleryViewer{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.9);
+display:none;
+justify-content:center;
+align-items:center;
+z-index:99999;
+}
+
+#galleryViewer img{
+max-width:90%;
+max-height:80%;
+border-radius:10px;
+}
+
+.close{
+position:absolute;
+top:20px;
+right:30px;
+font-size:30px;
+color:white;
+cursor:pointer;
+}
+
+.nav{
+position:absolute;
+top:50%;
+font-size:40px;
+color:white;
+cursor:pointer;
+user-select:none;
+}
+
+.prev{left:30px;}
+.next{right:30px;}
+</style>
+</head>
+
+<body>
+
+<div id="intro">
+<div id="countdown"></div>
+<h1 id="introText"></h1>
+</div>
+
+<div class="balloon-container" id="balloons"></div>
+
+<audio id="bgMusic" loop> <source src="music.mp3" type="audio/mpeg">
+ </audio> 
+ <div class="music-btn" onclick="toggleMusic()">🎵</div>
+
+
+<section class="hero">
+<h1>Happy Birthday Nandani ❤️</h1>
+<div>10 April — the day my favorite person was born</div>
+</section>
+  <section class="hero">
+        <h1>Happy Birthday Nandani ❤️</h1>
+        <p>10 April — The most beautiful day of the year</p>
+        <div id="loveTimer" style="font-weight: 600; color: var(--primary); margin-top: 20px;"></div>
+    </section>
+
+    <section>
+        <h2>Blow the Candle & Make a Wish</h2>
+        <div class="cake-wrapper" onclick="blowCandle()">
+    <div class="cake-body">
+        <div class="plate"></div>
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+        <div class="icing-top"></div>
+        <div class="dripping dripping-1"></div>
+        <div class="dripping dripping-2"></div>
+        <div class="candle-stick">
+            <div class="flame-animation" id="birthdayFlame"></div>
+        </div>
+    </div>
+    <p id="wishText" style="display:none; color:#ff4d88; font-weight:600; margin-top:20px;">
+        May all your dreams come true! 🎂✨
+    </p>
+</div>
+        <p id="wishMsg" style="display:none; color: var(--primary);">May all your dreams come true! 🎂✨</p>
+    </section>
+<section>
+<h2>Our Beginning</h2>
+
+<div class="card">
+
+<p>Our story started unexpectedly on Instagram.</p>
+<p>On 4 December 2025 we truly began knowing each other.</p>
+
+<div id="loveTimer"></div>
+
+</div>
+</section>
+
+<section>
+<h2>Us</h2>
+<img src="us.jpeg" style="width:250px;border-radius:20px;" loading="lazy">
+</section>
+
+
+<section>
+<h2>Your Moments</h2>
+
+<div class="gallery">
+
+<img src="p1.jpeg" onclick="openGallery(this)">
+<img src="p2.jpeg" onclick="openGallery(this)">
+<img src="p3.jpeg" onclick="openGallery(this)">
+<img src="p4.jpeg" onclick="openGallery(this)">
+<img src="p5.jpeg" onclick="openGallery(this)">
+<img src="p6.jpeg" onclick="openGallery(this)">
+<img src="p7.jpeg" onclick="openGallery(this)">
+<img src="p8.jpeg" onclick="openGallery(this)">
+<img src="p9.jpeg" onclick="openGallery(this)">
+
+</div>
+
+</section>
+<section>
+<h2>Your Cute side pick</h2>
+
+<div class="gallery">
+
+
+<img src="mask2.jpeg" loading="lazy">
+<img src="mask3.jpeg" loading="lazy">
+<img src="mask4.jpeg" loading="lazy">
+<img src="mask5.jpeg" loading="lazy">
+<img src="mask6.jpeg" loading="lazy">
+<img src="mask7.jpeg" loading="lazy">
+<img src="mask1.jpeg" loading="lazy">
+<img src="mask8.png" loading="lazy">
+<img src="mask 9.png" loading="lazy">
+<img src="mask10.png" loading="lazy">
+</div>
+</section>
+
+<section>
+<h2>My Letter To You</h2>
+<img src="note.png" class="note-img" loading="lazy">
+</section>
+
+<section id="finalMessage">
+
+<h2>For You</h2>
+
+<div class="card">
+
+<p>Nandani, you became someone very special in my life.</p>
+
+<input type="password" id="secretInput" placeholder="Enter the name you gave me 😉">
+
+<br><br>
+
+<button onclick="unlock()">Unlock</button>
+
+<div id="secretMessage" style="display:none;margin-top:15px;"></div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Just One More Thing</h2>
+
+<div class="card">
+
+<p>
+No matter what happens in the future,
+I will always remember the day I made this page
+for your birthday.
+</p>
+
+<p>
+Because it was made for one person only — you.
+</p>
+
+</div>
+
+
+
+
+</div>
+
+</div>
+
+</section>
+<section class="gift-section">
+    <h2>Tap Each Gift for a Surprise 🎁</h2>
+    <div class="gift-container">
+        <div class="gift-item" onclick="revealGift(this, 'Your smile makes my whole day better! ❤️')">
+            <div class="gift-box-icon">🎁</div>
+        </div>
+        <div class="gift-item" onclick="revealGift(this, 'I love how you care for the little things. ✨')">
+            <div class="gift-box-icon">🎁</div>
+        </div>
+        <div class="gift-item" onclick="revealGift(this, 'You are my favorite person to talk to. 📞')">
+            <div class="gift-box-icon">🎁</div>
+        </div>
+        <div class="gift-item" onclick="revealGift(this, 'I always love you mera bachaa💕')">
+            <div class="gift-box-icon">🎁</div>
+        </div>
+    </div>
+</section>
+<section class="special-gift-section">
+    <h2>The Grand Surprise 🌟</h2>
+    
+    <div class="special-gift-card" onclick="openSurprise()">
+        <div class="gift-box-large">🎁</div>
+        <p>Click to open your final birthday surprise!</p>
+    </div>
+</section>
+<script>
+
+/* colors */
+const colors=["#ff4d88","#ffd93d","#6bcBef","#ff9f1c","#ff6f91"];
+
+/* music */
+const music=document.getElementById("bgMusic");
+
+function toggleMusic(){
+music.paused?music.play():music.pause();
+}
+
+/* countdown intro */
+const message="Happy Birthday Nandani ❤️";
+const introText=document.getElementById("introText");
+const countdown=document.getElementById("countdown");
+
+let i=0;
+
+function startCountdown(){
+
+let nums=["3","2","1"];
+let index=0;
+
+let interval=setInterval(()=>{
+
+countdown.innerHTML=nums[index];
+index++;
+
+if(index===nums.length){
+
+clearInterval(interval);
+
+setTimeout(()=>{
+countdown.innerHTML="";
+typeText();
+},700);
+
+}
+
+},1000);
+
+}
+
+function typeText(){
+
+if(i<message.length){
+introText.innerHTML+=message.charAt(i);
+i++;
+setTimeout(typeText,80);
+}else{
+launchFireworks();
+setTimeout(()=>document.getElementById("intro").style.display="none",3500);
+}
+
+}
+
+window.onload=()=>setTimeout(startCountdown,600);
+
+
+/* fireworks */
+
+function launchFireworks(){
+
+const intro=document.getElementById("intro");
+
+for(let i=0;i<8;i++){
+
+setTimeout(()=>{
+
+const rocket=document.createElement("div");
+rocket.className="rocket";
+
+let x=Math.random()*window.innerWidth;
+
+rocket.style.left=x+"px";
+
+intro.appendChild(rocket);
+
+let pos=0;
+
+let fly=setInterval(()=>{
+
+pos+=6;
+
+rocket.style.bottom=pos+"px";
+
+/* trail */
+
+const trail=document.createElement("div");
+trail.className="trail";
+
+trail.style.left=(x+(Math.random()*6-3))+"px";
+trail.style.bottom=pos+"px";
+
+intro.appendChild(trail);
+
+setTimeout(()=>trail.remove(),300);
+
+/* explode */
+
+if(pos>window.innerHeight*0.75){
+
+clearInterval(fly);
+
+explodeRocket(x,pos);
+
+rocket.remove();
+
+}
+
+},20);
+
+},i*700);
+
+}
+
+}
+
+
+function explodeRocket(x,y){
+
+for(let i=0;i<80;i++){
+
+const spark=document.createElement("div");
+
+spark.className="spark";
+
+spark.style.background=colors[Math.floor(Math.random()*colors.length)];
+
+spark.style.left=x+"px";
+spark.style.bottom=y+"px";
+
+document.body.appendChild(spark);
+
+const angle=Math.random()*Math.PI*2;
+const distance=120+Math.random()*80;
+
+spark.animate([
+{transform:"translate(0,0)",opacity:1},
+{transform:`translate(${Math.cos(angle)*distance}px,${Math.sin(angle)*distance}px)`,opacity:0}
+],
+{
+duration:1200,
+easing:"ease-out"
+});
+
+setTimeout(()=>spark.remove(),1200);
+
+}
+
+}
+
+/* balloons */
+function createBalloon(){
+
+const balloon=document.createElement("div");
+
+balloon.className="balloon";
+
+balloon.style.left=Math.random()*100+"vw";
+balloon.style.background=colors[Math.floor(Math.random()*colors.length)];
+balloon.style.animationDuration=(6+Math.random()*4)+"s";
+
+document.getElementById("balloons").appendChild(balloon);
+
+setTimeout(()=>balloon.remove(),10000);
+
+}
+
+setInterval(createBalloon,900);
+
+/* timer */
+
+
+const startDate = new Date("December 4, 2025 00:00:00");
+
+function updateTimer(){
+
+const now = new Date();
+const diff = now - startDate;
+
+const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+const minutes = Math.floor((diff / (1000 * 60)) % 60);
+const seconds = Math.floor((diff / 1000) % 60);
+
+document.getElementById("loveTimer").innerHTML =
+`${days} days • ${hours} hours • ${minutes} minutes • ${seconds} seconds ❤️`;
+
+}
+
+setInterval(updateTimer,1000);
+updateTimer();
+
+
+
+/* hearts */
+document.addEventListener("scroll",()=>{
+
+const heart=document.createElement("div");
+
+heart.className="heart";
+
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*100+"vw";
+
+heart.style.bottom="0";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>heart.remove(),2000);
+
+});
+
+/* confetti */
+let triggered=false;
+
+function createConfetti(){
+
+for(let i=0;i<80;i++){
+
+const c=document.createElement("div");
+
+c.className="confetti";
+
+c.style.left=Math.random()*100+"vw";
+
+c.style.background=colors[Math.floor(Math.random()*colors.length)];
+
+c.style.animationDuration=(3+Math.random()*3)+"s";
+
+document.body.appendChild(c);
+
+setTimeout(()=>c.remove(),6000);
+
+}
+
+}
+
+window.addEventListener("scroll",()=>{
+
+const section=document.getElementById("finalMessage");
+
+const pos=section.getBoundingClientRect().top;
+
+if(pos<window.innerHeight && !triggered){
+
+createConfetti();
+
+triggered=true;
+
+}
+
+});
+
+/* password */
+const secretText=`If you unlocked this message, it means you explored the whole page… and that honestly makes me smile.
+
+Our story started in such a random way.
+One follow request, one message, and slowly you became someone very important in my life.
+
+Since then we've had good moments, silly moments, and even a few fights. But through all of that, you stayed in my thoughts and in my life.
+
+Mera bachaa, I may not always say things perfectly, but one thing is true — you matter to me more than you probably realize.
+
+On your birthday I don't just wish you happiness for today.
+I wish that every dream you're working for becomes real, that you stay strong in difficult moments, and that you always keep that spark that makes you *you*.
+
+And if life keeps our paths together, I'll always be grateful that the girl who once rejected my follow request… became someone so special in my story.
+
+Happy Birthday, mera bachaa ❤️
+
+— Dhananjay`;
+
+function unlock(){
+
+const code=document.getElementById("secretInput").value.toLowerCase();
+
+if(code==="sanchit"){ // CHANGE THIS PASSWORD HERE
+
+const box=document.getElementById("secretMessage");
+
+box.style.display="block";
+
+let index=0;
+
+function type(){
+
+if(index<secretText.length){
+
+box.innerHTML+=secretText.charAt(index);
+
+index++;
+
+setTimeout(type,25);
+
+}
+
+}
+
+type();
+
+/* --- SPECIAL UNLOCK ANIMATION --- */
+
+// 1. Create a burst of hearts
+for(let i=0;i<50;i++){
+const heart=document.createElement("div");
+heart.innerHTML="❤️";
+heart.style.position="fixed";
+heart.style.left=Math.random()*100+"vw";
+heart.style.top=Math.random()*100+"vh";
+heart.style.fontSize=(20+Math.random()*30)+"px";
+heart.style.animation="heartFloat 2s forwards";
+document.body.appendChild(heart);
+setTimeout(()=>heart.remove(),2000);
+}
+
+// 2. Create a burst of confetti
+for(let i=0;i<100;i++){
+const c=document.createElement("div");
+c.className="confetti";
+c.style.left=Math.random()*100+"vw";
+c.style.top=Math.random()*100+"vh";
+c.style.background=colors[Math.floor(Math.random()*colors.length)];
+c.style.animationDuration=(2+Math.random()*3)+"s";
+document.body.appendChild(c);
+setTimeout(()=>c.remove(),5000);
+}
+
+// 3. Play a success sound (optional)
+// const audio = new Audio('success.mp3');
+// audio.play();
+
+}else{
+
+alert("Wrong code 😜 Try again!");
+
+}
+
+}
+
+/* start music when user clicks anywhere */
+document.addEventListener("click", startMusicOnce);
+
+function startMusicOnce(){
+    music.play();
+    document.removeEventListener("click", startMusicOnce);
+}
+
+/* button control */
+
+function toggleMusic(){
+    if(music.paused){
+        music.play();
+    }else{
+        music.pause();
+    }
+    /* cake */
+}
+function blowCandle() {
+    const flame = document.getElementById('birthdayFlame');
+    const wish = document.getElementById('wishText');
+
+    // 1. Hide the flame
+    flame.style.display = 'none';
+
+    // 2. Show the wish message
+    wish.style.display = 'block';
+
+    // 3. Optional: Phone vibration for Vivo
+    if (navigator.vibrate) {
+        navigator.vibrate(150); 
+    }
+
+    // 4. Console log to confirm it works
+    console.log("Candle blown out!");
+}
+function revealGift(element, message) {
+    // Check if the gift is already opened to avoid repeating
+    if (element.classList.contains('opened')) return;
+
+    // 1. Add the 'opened' class
+    element.classList.add('opened');
+
+    // 2. Mobile vibration for that "Pop" feeling
+    if (navigator.vibrate) {
+        navigator.vibrate(50); 
+    }
+
+    // 3. Replace the icon with your text
+    element.innerHTML = `<div class="gift-text">${message}</div>`;
+
+    // 4. Create a small burst of hearts just for this gift
+    for (let i = 0; i < 6; i++) {
+        createMiniHeart(element);
+    }
+}
+
+function createMiniHeart(parent) {
+    const heart = document.createElement("span");
+    heart.innerHTML = "❤️";
+    heart.style.position = "absolute";
+    heart.style.fontSize = "12px";
+    heart.style.left = "50%";
+    heart.style.top = "50%";
+    heart.style.transition = "all 0.8s ease-out";
+    parent.appendChild(heart);
+
+    setTimeout(() => {
+        const x = (Math.random() - 0.5) * 100;
+        const y = (Math.random() - 0.5) * 100;
+        heart.style.transform = `translate(${x}px, ${y}px)`;
+        heart.style.opacity = "0";
+    }, 50);
+
+    setTimeout(() => heart.remove(), 800);
+}
+function openSurprise() {
+    // 1. Vibration for her Vivo
+    if (navigator.vibrate) {
+        navigator.vibrate([100, 50, 100]); 
+    }
+
+    // 2. Alert or Heart Burst (Optional)
+    alert("Opening your final surprise, mera bachaa... ❤️");
+
+    // 3. Open the new website
+    // Replace the URL with your actual Netlify link
+    setTimeout(() => {
+        window.open("https://nandanibday.netlify.app/", "_blank");
+    }, 500);
+}
+let images=document.querySelectorAll(".gallery img");
+let currentIndex=0;
+
+function openGallery(img){
+
+document.getElementById("galleryViewer").style.display="flex";
+
+document.getElementById("galleryImage").src=img.src;
+
+currentIndex=[...images].indexOf(img);
+
+}
+
+function closeGallery(){
+document.getElementById("galleryViewer").style.display="none";
+}
+
+function nextImage(){
+
+currentIndex++;
+
+if(currentIndex>=images.length) currentIndex=0;
+
+document.getElementById("galleryImage").src=images[currentIndex].src;
+
+}
+
+function prevImage(){
+
+currentIndex--;
+
+if(currentIndex<0) currentIndex=images.length-1;
+
+document.getElementById("galleryImage").src=images[currentIndex].src;
+
+}
+</script>
+
+
+
+<div id="galleryViewer">
+
+<span class="close" onclick="closeGallery()">✕</span>
+
+<img id="galleryImage">
+
+<div class="nav prev" onclick="prevImage()">❮</div>
+<div class="nav next" onclick="nextImage()">❯</div>
+
+</div>
+
+
+</body>
+</html>
